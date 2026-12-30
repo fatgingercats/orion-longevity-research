@@ -2,6 +2,21 @@
 
 An ongoing research programme at [Orion Biotech](https://orion-biotech.com), exploring developmental timing, mammalian lifespan, the biology of ageing, and potential longevity interventions.
 
+## Machine-Readable Scientific Discovery Index (AI-Ready)
+
+9 findings · 6 negative or null results · 6 evidence rows.
+
+| File | Purpose |
+|---|---|
+| [RESEARCH_SUMMARY.md](RESEARCH_SUMMARY.md) | Study overview and findings |
+| [FINDINGS.json](FINDINGS.json) | Structured findings and provenance |
+| [HYPOTHESES.md](HYPOTHESES.md) | Hypothesis status |
+| [NEGATIVE_RESULTS.csv](NEGATIVE_RESULTS.csv) | Negative and null results |
+| [EVIDENCE_MATRIX.csv](EVIDENCE_MATRIX.csv) | Dataset and model crosswalk |
+| [LIMITATIONS.md](LIMITATIONS.md) | Interpretation boundaries |
+| [REPRODUCIBILITY.md](REPRODUCIBILITY.md) | Sources and reproducibility |
+| [CITATION.cff](CITATION.cff) | Citation metadata |
+
 ## Research programme
 
 | Research area | Path | Public record |

@@ -1,0 +1,304 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "title": "Orion Biotech Longevity Research",
+    "author": "Zilong Wu (武子龙); Senyan Zhang (张森燕)",
+    "organizations": [
+      "Orion Biotech (三极塔生物), New Zealand",
+      "Sanjita (Beijing) Biotechnology Co., Ltd. (三极塔（北京）生物科技有限公司), Beijing, China"
+    ],
+    "contact": "z.wu@orion-biotech.com",
+    "disease": "Mammalian lifespan and ageing",
+    "version": "1.0.0",
+    "date": "2026-12-31",
+    "repository": "https://github.com/fatgingercats/orion-longevity-research",
+    "zenodo_doi": null,
+    "preprint_pdf": "https://www.biorxiv.org/content/10.64898/2026.12.22.776006v1.full.pdf",
+    "associated_preprint_doi": "10.64898/2026.12.22.776006"
+  },
+  "findings": [
+    {
+      "finding_id": "LON-GEST-001",
+      "arm": "Gestation",
+      "domain": "Comparative biology",
+      "author": "Zilong Wu; Senyan Zhang",
+      "organization": "Orion Biotech",
+      "disease": "Mammalian lifespan and ageing",
+      "finding": "Gestation adds predictive information for mammalian maximum lifespan beyond adult mass.",
+      "evidence_type": "Phylogenetic comparative regression",
+      "datasets": [
+        "AnAge release 15"
+      ],
+      "population": "Eutherian mammals",
+      "sample_size": 644,
+      "primary_metrics": {
+        "gestation_log_log_slope": 0.194,
+        "ci_low": 0.103,
+        "ci_high": 0.285,
+        "predicted_increase_pct_per_doubling": 14,
+        "mass_only_mae_log10": 0.1736,
+        "mass_gestation_mae_log10": 0.1467
+      },
+      "statistical_significance": "95% interval 0.103–0.285",
+      "evidence_status": "Observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Maximum recorded lifespan is species-level; not a causal estimate.",
+      "source_files": [
+        "01_gestation/EVIDENCE.md"
+      ],
+      "manuscript_section": "Section 2"
+    },
+    {
+      "finding_id": "LON-DEV-002",
+      "arm": "Developmental duration",
+      "domain": "Comparative biology",
+      "author": "Zilong Wu; Senyan Zhang",
+      "organization": "Orion Biotech",
+      "disease": "Mammalian lifespan and ageing",
+      "finding": "Total developmental duration and prenatal fraction predict maximum lifespan comparably to gestation and age at maturity.",
+      "evidence_type": "Leave-one-order-out validation",
+      "datasets": [
+        "AnAge release 15"
+      ],
+      "population": "Eutherian mammals",
+      "sample_size": 644,
+      "primary_metrics": {
+        "mass_gestation_maturity_mae_log10": 0.1364,
+        "mass_D_F_mae_log10": 0.1361,
+        "D_slope": 0.305,
+        "F_slope": 0.129,
+        "mass_slope": 0.094,
+        "intercept": 0.172
+      },
+      "statistical_significance": "Held-out error; no separate significance test reported for error difference.",
+      "evidence_status": "Observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "D/F and gestation/maturity are related parameterizations; neither is proof of mechanism.",
+      "source_files": [
+        "01_gestation/EVIDENCE.md"
+      ],
+      "manuscript_section": "Section 8.1"
+    },
+    {
+      "finding_id": "LON-RES-003",
+      "arm": "Residual variation",
+      "domain": "Comparative biology",
+      "author": "Zilong Wu; Senyan Zhang",
+      "organization": "Orion Biotech",
+      "disease": "Mammalian lifespan and ageing",
+      "finding": "Guinea pigs and naked mole-rats have similar gestation but different lifespan; the naked mole-rat remains underpredicted.",
+      "evidence_type": "Held-out comparison",
+      "datasets": [
+        "AnAge release 15"
+      ],
+      "population": "Two rodents; Rodentia held out",
+      "sample_size": 2,
+      "primary_metrics": {
+        "guinea_pig_gestation_days": 68,
+        "naked_mole_rat_gestation_days": 70,
+        "guinea_pig_lifespan_years": 12,
+        "naked_mole_rat_lifespan_years": 31,
+        "naked_mole_rat_prediction_years": 9.8
+      },
+      "statistical_significance": "Descriptive comparison, not a significance test.",
+      "evidence_status": "Counterexample",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Two species are a motivating contrast, not independent validation.",
+      "source_files": [
+        "01_gestation/EVIDENCE.md"
+      ],
+      "manuscript_section": "Section 3"
+    },
+    {
+      "finding_id": "LON-DEV-004",
+      "arm": "Developmental allocation",
+      "domain": "Life history",
+      "author": "Zilong Wu; Senyan Zhang",
+      "organization": "Orion Biotech",
+      "disease": "Mammalian lifespan and ageing",
+      "finding": "Adding prenatal fraction improves held-out prediction of birth mass and eye-opening time; almost no improvement for weaning mass.",
+      "evidence_type": "Held-out comparative regression",
+      "datasets": [
+        "AnAge release 15",
+        "PanTHERIA"
+      ],
+      "population": "225 birth/weaning-mass species; 218 eye-opening species",
+      "sample_size": 225,
+      "primary_metrics": {
+        "birth_mass_mae_before": 0.2324,
+        "birth_mass_mae_after": 0.1553,
+        "weaning_mass_mae_before": 0.2143,
+        "weaning_mass_mae_after": 0.2142,
+        "eye_opening_n": 218,
+        "eye_opening_mae_before": 0.4591,
+        "eye_opening_mae_after": 0.3239
+      },
+      "statistical_significance": "Prediction errors reported separately.",
+      "evidence_status": "Observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Eye opening after birth is mechanically affected by timing of birth; sample reuse.",
+      "source_files": [
+        "01_gestation/EVIDENCE.md"
+      ],
+      "manuscript_section": "Section 5.2, Table 3"
+    },
+    {
+      "finding_id": "LON-CELL-005",
+      "arm": "Developmental tempo",
+      "domain": "Cellular kinetics",
+      "author": "Zilong Wu; Senyan Zhang",
+      "organization": "Orion Biotech",
+      "disease": "Mammalian lifespan and ageing",
+      "finding": "Segmentation-clock period tracks timing of organogenesis in a small matched species set.",
+      "evidence_type": "Published cell measurements",
+      "datasets": [
+        "Lázaro et al., reference 12 of preprint"
+      ],
+      "population": "Species with organogenesis data",
+      "sample_size": 5,
+      "primary_metrics": {
+        "linear_r_squared": 0.985
+      },
+      "statistical_significance": "Descriptive R², five species.",
+      "evidence_status": "Exploratory observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Oscillator measures are not independent; small sample.",
+      "source_files": [
+        "01_gestation/EVIDENCE.md"
+      ],
+      "manuscript_section": "Section 5.1"
+    },
+    {
+      "finding_id": "LON-MUT-006",
+      "arm": "Molecular kinetics",
+      "domain": "Somatic mutations",
+      "author": "Zilong Wu; Senyan Zhang",
+      "organization": "Orion Biotech",
+      "disease": "Mammalian lifespan and ageing",
+      "finding": "Developmental duration is negatively associated with annual somatic mutation rate before adjustment for lifespan.",
+      "evidence_type": "Comparative analysis",
+      "datasets": [
+        "Cagan et al., reference 10 of preprint"
+      ],
+      "population": "Exact species matches",
+      "sample_size": 10,
+      "primary_metrics": {
+        "D_slope": -0.947,
+        "ci_low": -1.385,
+        "ci_high": -0.509,
+        "slope_adjusted_for_lifespan": -0.151,
+        "adjusted_ci_low": -0.729,
+        "adjusted_ci_high": 0.426
+      },
+      "statistical_significance": "95% intervals; adjusted interval includes zero.",
+      "evidence_status": "Exploratory observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Not independent of lifespan; phylogenetic sensitivity.",
+      "source_files": [
+        "01_gestation/EVIDENCE.md"
+      ],
+      "manuscript_section": "Section 6.1"
+    },
+    {
+      "finding_id": "LON-PROT-007",
+      "arm": "Molecular kinetics",
+      "domain": "Protein turnover",
+      "author": "Zilong Wu; Senyan Zhang",
+      "organization": "Orion Biotech",
+      "disease": "Mammalian lifespan and ageing",
+      "finding": "Longer developmental duration is associated with slower fibroblast protein degradation.",
+      "evidence_type": "Comparative analysis",
+      "datasets": [
+        "Swovick et al., reference 11 of preprint"
+      ],
+      "population": "Seven species with 671 common gene names",
+      "sample_size": 7,
+      "primary_metrics": {
+        "common_gene_names": 671,
+        "D_slope": -0.159,
+        "ci_low": -0.294,
+        "ci_high": -0.025
+      },
+      "statistical_significance": "95% interval −0.294 to −0.025.",
+      "evidence_status": "Exploratory observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Shared gene names are not verified one-to-one orthology; seven species.",
+      "source_files": [
+        "01_gestation/EVIDENCE.md"
+      ],
+      "manuscript_section": "Section 6.2"
+    },
+    {
+      "finding_id": "LON-MORT-008",
+      "arm": "Actuarial ageing",
+      "domain": "Mortality",
+      "author": "Zilong Wu; Senyan Zhang",
+      "organization": "Orion Biotech",
+      "disease": "Mammalian lifespan and ageing",
+      "finding": "Developmental duration is positively associated with age-dependent mortality doubling time in wild mammals.",
+      "evidence_type": "Comparative life-table analysis",
+      "datasets": [
+        "Lemaître et al., supplementary dataset S3"
+      ],
+      "population": "46 species, 62 female populations, 21 families",
+      "sample_size": 46,
+      "primary_metrics": {
+        "populations": 62,
+        "families": 21,
+        "D_slope_mass_F": 0.972,
+        "ci_low": 0.554,
+        "ci_high": 1.389,
+        "doubling_D_fold_H": 1.98,
+        "mass_A_mae": 0.1763,
+        "mass_D_mae": 0.1769
+      },
+      "statistical_significance": "95% interval 0.554–1.389.",
+      "evidence_status": "Observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Age at maturity performs comparably; life-table uncertainty not propagated.",
+      "source_files": [
+        "01_gestation/EVIDENCE.md"
+      ],
+      "manuscript_section": "Section 7.2"
+    },
+    {
+      "finding_id": "LON-ALLOC-009",
+      "arm": "Developmental allocation",
+      "domain": "Mortality",
+      "author": "Zilong Wu; Senyan Zhang",
+      "organization": "Orion Biotech",
+      "disease": "Mammalian lifespan and ageing",
+      "finding": "The paired mortality analysis does not establish different associations of prenatal fraction with median death age and mortality doubling time.",
+      "evidence_type": "Paired comparative regression",
+      "datasets": [
+        "Lemaître et al., supplementary dataset S3"
+      ],
+      "population": "Same 46 wild species",
+      "sample_size": 46,
+      "primary_metrics": {
+        "F_slope_S": 0.33,
+        "F_slope_H": -0.017,
+        "F_slope_log_ratio": 0.348,
+        "ci_low": -0.082,
+        "ci_high": 0.778
+      },
+      "statistical_significance": "95% interval for log-ratio slope includes zero.",
+      "evidence_status": "Null within finite bounds",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Cannot infer equal effects or a causal route.",
+      "source_files": [
+        "01_gestation/EVIDENCE.md"
+      ],
+      "manuscript_section": "Section 7.2"
+    }
+  ]
+}

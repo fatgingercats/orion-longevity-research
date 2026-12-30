@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the relevant public record and repository version."
+title: "Orion Biotech Longevity Research"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-31
+repository-code: "https://github.com/fatgingercats/orion-longevity-research"
+url: "https://github.com/fatgingercats/orion-longevity-research"
+authors:
+  - family-names: "Wu"
+    given-names: "Zilong"
+    affiliation: "Orion Biotech (三极塔生物), New Zealand; Sanjita (Beijing) Biotechnology Co., Ltd. (三极塔（北京）生物科技有限公司), Beijing, China"
+    email: "z.wu@orion-biotech.com"
+  - family-names: "Zhang"
+    given-names: "Senyan"
+    affiliation: "Orion Biotech (三极塔生物), New Zealand; Sanjita (Beijing) Biotechnology Co., Ltd. (三极塔（北京）生物科技有限公司), Beijing, China"
+preferred-citation:
+  type: article
+  title: "Gestation Predicts Maximum Lifespan in Mammals"
+  doi: "10.64898/2026.12.22.776006"
+  url: "https://doi.org/10.64898/2026.12.22.776006"
+  year: 2026
+  authors:
+    - family-names: "Wu"
+      given-names: "Zilong"
+    - family-names: "Zhang"
+      given-names: "Senyan"
